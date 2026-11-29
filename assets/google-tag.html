@@ -3,7 +3,9 @@
   every page's <head> by the `geog567` profile (_quarto-geog567.yml), so the
   public copy on daveparr.com/google-earth-engine/ doesn't get it.
   This is Google's standard GTM snippet. Its gtm.start event is what tells the
-  container to fire its tags. gtag() is defined too, for tags that call it.
+  container to fire its tags. Below it, the Google tag (gtag.js) sends page
+  views to the GA4 property G-GREV8EM7D7. Don't also add a GA4 tag for
+  G-GREV8EM7D7 inside the GTM container, or every page view counts twice.
   The matching <noscript> fallback is assets/google-tag-body.html.
 -->
 <script>
@@ -14,4 +16,9 @@
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-K9P9ZMLC');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GREV8EM7D7"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-GREV8EM7D7');
 </script>
