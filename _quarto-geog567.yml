@@ -4,9 +4,14 @@
 format:
   html:
     include-in-header:
+      # Google Tag Manager (GTM-K9P9ZMLC), geog567.org only.
+      - assets/google-tag.html
       - assets/auth-gate.html
       # Home-screen app: manifest, icons, iPhone tags, offline service worker.
       - assets/pwa-head.html
+    # GTM's <noscript> fallback, just inside <body>.
+    include-before-body:
+      - assets/google-tag-body.html
     # "Ask a question" on highlighted text, and "My questions" (needs the gate).
     # Then polls and surveys (banner + "Polls"; uses the dialog styles above),
     # and "Notifications" (announcements as push notifications).
@@ -16,12 +21,9 @@ format:
       - assets/notifications.html
 
 book:
-  # GA4 for geog567.org only (daveparr.com/google-earth-engine/
-  # gets daveparr.com's own tag from that site's build, so this stays out of
-  # the default _quarto.yml). Turned off until GEOG 567 has its own GA4
-  # property: create one at analytics.google.com, then uncomment this line
-  # with its measurement ID. (G-E3QTGKCHDQ is GEOG 215's; don't reuse it.)
-  # google-analytics: "G-XXXXXXXXXX"
+  # Analytics for geog567.org go through Google Tag Manager
+  # (assets/google-tag.html, GTM-K9P9ZMLC), so Quarto's own google-analytics
+  # option stays off. Don't add GEOG 215's G-E3QTGKCHDQ here.
 
   # Privacy policy link on every page (the sign-in screen links to it too).
   page-footer:
