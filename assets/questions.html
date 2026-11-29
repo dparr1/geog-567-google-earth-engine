@@ -26,30 +26,30 @@
     font-family: inherit;
   }
   #sds-ask-btn.sds-show { display: block; }
-  #sds-ask-btn:focus-visible { outline: 3px solid #f2c94c; outline-offset: 2px; }
+  #sds-ask-btn:focus-visible { outline: 3px solid #FFD340; outline-offset: 2px; }
 
   .sds-dialog {
     width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
-    padding: 0; border: 1px solid #d9dee3; border-radius: 10px;
-    color: #1f2933; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+    padding: 0; border: 1px solid #CFD3D5; border-radius: 10px;
+    color: #000000; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
   }
   .sds-dialog::backdrop { background: rgba(15, 23, 32, 0.45); }
   .sds-dialog form, .sds-dialog .sds-body { padding: 20px 20px 16px; }
   .sds-dialog h2 { font-size: 1.15rem; margin: 0 0 12px; border: 0; padding: 0; }
   .sds-dialog .sds-quote {
     margin: 0 0 14px; padding: 8px 12px; max-height: 9em; overflow: auto;
-    border-left: 4px solid #f2c94c; background: #fffbea; font-size: 0.92rem;
+    border-left: 4px solid #FFD340; background: #FFEEC2; font-size: 0.92rem;
     white-space: pre-wrap; overflow-wrap: anywhere;
   }
   .sds-dialog label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; }
   .sds-dialog textarea {
     width: 100%; box-sizing: border-box; min-height: 7em; padding: 8px 10px;
-    font: inherit; font-size: 0.95rem; border: 1px solid #bcc5ce; border-radius: 6px; resize: vertical;
+    font: inherit; font-size: 0.95rem; border: 1px solid #CFD3D5; border-radius: 6px; resize: vertical;
   }
-  .sds-dialog .sds-note { margin: 8px 0 0; font-size: 0.8rem; color: #52606d; }
+  .sds-dialog .sds-note { margin: 8px 0 0; font-size: 0.8rem; color: #5B6670; }
   .sds-dialog .sds-msg { min-height: 1.2em; margin: 10px 0 0; font-size: 0.9rem; }
-  .sds-dialog .sds-msg.sds-error { color: #b42318; }
-  .sds-dialog .sds-msg.sds-ok { color: #1e7b4f; }
+  .sds-dialog .sds-msg.sds-error { color: #9F237E; }
+  .sds-dialog .sds-msg.sds-ok { color: #006D6A; }
   .sds-dialog .sds-buttons { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
   .sds-dialog .sds-buttons button {
     padding: 7px 14px; font: inherit; font-size: 0.9rem; font-weight: 600;
@@ -60,33 +60,33 @@
   .sds-dialog .sds-secondary { color: #13294B; background: transparent; }
 
   .sds-dialog .sds-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-  .sds-dialog .sds-item { padding: 12px; border: 1px solid #e4e7eb; border-radius: 8px; }
-  .sds-dialog .sds-item .sds-where { font-size: 0.82rem; color: #52606d; margin-bottom: 6px; }
+  .sds-dialog .sds-item { padding: 12px; border: 1px solid #CFD3D5; border-radius: 8px; }
+  .sds-dialog .sds-item .sds-where { font-size: 0.82rem; color: #5B6670; margin-bottom: 6px; }
   .sds-dialog .sds-item .sds-quote { max-height: 5em; margin-bottom: 8px; font-size: 0.85rem; }
   .sds-dialog .sds-item .sds-q { margin: 0 0 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
   .sds-dialog .sds-item .sds-a {
-    margin: 0; padding: 8px 10px; border-radius: 6px; background: #e6f4ec;
+    margin: 0; padding: 8px 10px; border-radius: 6px; background: #B6DDC0;
     white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.93rem;
   }
-  .sds-dialog .sds-item .sds-a strong { display: block; font-size: 0.8rem; color: #1e7b4f; margin-bottom: 2px; }
-  .sds-dialog .sds-item.sds-new { border-color: #1e7b4f; }
-  .sds-dialog .sds-empty { color: #52606d; }
+  .sds-dialog .sds-item .sds-a strong { display: block; font-size: 0.8rem; color: #006D6A; margin-bottom: 2px; }
+  .sds-dialog .sds-item.sds-new { border-color: #006D6A; }
+  .sds-dialog .sds-empty { color: #5B6670; }
   .sds-badge {
     display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
-    background: #eef1f4; color: #52606d; vertical-align: 1px;
+    background: #ECEDED; color: #5B6670; vertical-align: 1px;
   }
-  .sds-badge.sds-answered { background: #e6f4ec; color: #1e7b4f; }
+  .sds-badge.sds-answered { background: #B6DDC0; color: #006D6A; }
 
   #sds-myq-btn .sds-dot {
     display: inline-block; min-width: 1.4em; margin-left: 4px; padding: 0 5px; border-radius: 999px;
-    background: #1e7b4f; color: #fff; font-weight: 700; text-align: center;
+    background: #006D6A; color: #fff; font-weight: 700; text-align: center;
   }
 
   #sds-ask-tip {
     position: fixed; left: 16px; right: 16px; bottom: 60px; z-index: 9999;
     width: fit-content; max-width: 560px; margin: 0 auto; padding: 8px 12px 8px 14px; border-radius: 8px;
     display: flex; gap: 10px; align-items: center;
-    color: #fff; background: #1f2933; font-size: 0.88rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    color: #fff; background: #000000; font-size: 0.88rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
   }
   #sds-ask-tip button {
     padding: 2px 8px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 4px;
@@ -94,8 +94,8 @@
   }
 
   /* The passage a link points to (?sds-ask=...). */
-  ::highlight(sds-asked) { background-color: #ffe58a; }
-  mark.sds-asked { background-color: #ffe58a; padding: 0; }
+  ::highlight(sds-asked) { background-color: #FFD340; }
+  mark.sds-asked { background-color: #FFD340; padding: 0; }
 </style>
 
 <script>

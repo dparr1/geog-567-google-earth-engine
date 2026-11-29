@@ -4,16 +4,16 @@
 // Layered after sandstone (see the theme list in _quarto.yml), so these
 // replace Sandstone's own blues and grays.
 //
-// GEOG 567 takes its palette from its cover: Navy for the top menu,
-// headings and buttons, a Ginkgo line under the top menu (the gold trim of
-// the cover's "Built for GEOG 567" banner), Carolina Blue rules under section
-// headings (the cover's sky), and Franklin Fog for the sidebar. That sets it
-// apart from the GEOG 215 book (Bolin Creek), the GEOG 370 book (Piedmont
-// Pine) and the GEOG 491 book (Mountain Dusk).
+// Every color here is on that page; nothing else is used. GEOG 567 has a
+// Clay top menu with black text and a Navy line under it, Navy headings and
+// buttons, Carolina Blue rules under section headings, and Franklin Fog for
+// the sidebar. That sets it apart from the GEOG 215 book (Bolin Creek), the
+// GEOG 370 book (Piedmont Pine) and the GEOG 491 book (Mountain Dusk).
 //
 // Contrast notes (WCAG 2.2 AA, which UNC follows for digital materials):
-// - White on Navy is 14.5:1 (top menu, buttons).
-// - Coastal Sand on Navy is 12.6:1 (current page and hover in the top menu).
+// - Black on Clay is 5.9:1 (top menu). White on Clay is only 3.6:1, so the
+//   menu text is black.
+// - White on Navy is 14.5:1 (buttons).
 // - Navy text on white is 14.5:1, and 12.4:1 on Franklin Fog.
 // - Links use UNC's Hyperlink Blue (#007FAE, 4.5:1 on white), which UNC says
 //   to use on white only, so sidebar links use the body text color instead.
@@ -29,9 +29,12 @@ $unc-clay: #E95550;
 $unc-tulip-poplar: #FF9E1B;
 $unc-ginkgo: #FFD340;
 $unc-coastal-sand: #FFEEC2;
-$unc-piedmont-pine: #13294B;
-$unc-dogwood: #4B9CD3;
-$unc-navy-tint: #DCE6F2;      // light Navy, for highlights
+$unc-piedmont-pine: #006D6A;
+$unc-dogwood: #B6DDC0;
+$unc-cloud: #EDF5FB;          // Cloud, for highlights
+$unc-fordham-fountain: #B7D7ED;
+$unc-bolin-creek: #2C5080;
+$unc-black: #000000;
 $unc-beautyberry: #9F237E;
 
 // Bootstrap theme colors.
@@ -45,22 +48,23 @@ $light: $unc-franklin-fog;
 $dark: $unc-navy;
 
 // Text. Body text stays near-black for readability; headings are Navy.
-$body-color: #212529;
+$body-color: $unc-black;
 $headings-color: $unc-navy;
 $link-color: $unc-hyperlink-blue;
 $link-hover-color: $unc-navy;
 // Inline code (Bootstrap's default is pink); 7.4:1 on white.
 $code-color: $unc-beautyberry;
 
-// Top menu: Navy with white text; the current page and hover use
-// Coastal Sand.
-$navbar-bg: $unc-navy;
-$navbar-fg: #ffffff;
-$navbar-hl: $unc-coastal-sand;
+// Top menu: Clay with black text (5.9:1). White on Clay is only 3.6:1, too
+// low for menu-sized text, so the current page and hover are marked with a
+// Navy underline instead of a lighter color.
+$navbar-bg: $unc-clay;
+$navbar-fg: $unc-black;
+$navbar-hl: $unc-black;
 
 // Left sidebar: Franklin Fog; the current page is Navy.
 $sidebar-bg: $unc-franklin-fog;
-$sidebar-fg: #212529;
+$sidebar-fg: $unc-black;
 $sidebar-hl: $unc-navy;
 
 // Callout bars and icons.
@@ -72,9 +76,21 @@ $callout-color-warning: $unc-clay;
 
 /*-- scss:rules --*/
 
-// A Ginkgo line under the Navy top menu.
+// A Navy line under the Clay top menu, and a Navy underline on the current
+// page and on hover.
 .navbar {
-  border-bottom: 4px solid $unc-ginkgo;
+  border-bottom: 4px solid $unc-navy;
+}
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: $unc-navy;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.navbar .navbar-nav .nav-link.active {
+  font-weight: 700;
 }
 
 // Carolina Blue rule under section headings.
@@ -102,7 +118,7 @@ blockquote {
 }
 
 ::selection {
-  background: $unc-navy-tint;
+  background: $unc-cloud;
   color: $unc-navy;
 }
 

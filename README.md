@@ -176,9 +176,11 @@ Readers get:
   never cached. `assets/pwa-head.html` links them in (geog567 profile only), and the Cloudflare build
   copies them to the site root. After changing the cover, rerun `python3 scripts/make-splash.py` and
   `python3 scripts/make-icons.py path/to/AtkinsonHyperlegibleNext-ExtraBold.ttf`.
-- **Colors.** UNC Navy, with Ginkgo and Carolina Blue accents taken from the cover
-  (`assets/unc-colors.scss`), so the site looks different from GEOG 215 (Bolin Creek), GEOG 370
-  (Piedmont Pine) and GEOG 491 (Mountain Dusk).
+- **Colors.** Only colors from UNC's brand palette (https://identity.unc.edu/brand/color/): a Clay
+  top menu with black text and a Navy line under it, Navy headings and buttons, and Carolina Blue
+  accents (`assets/unc-colors.scss`). The sign-in screen, questions, polls, notifications, quizzes,
+  self-check questions, reading settings and grade table use the same palette. The admin page and
+  the quiz's instructor cartoon keep their own colors.
 
 ## Repository layout
 
@@ -225,8 +227,8 @@ merging publishes both sites.
 
 **November 29, 2026: the site is set up.** The structure, styling, build and deploy setup, sign-in,
 progress tracking, quizzes, questions, polls, glossary, references, admin page and home-screen app
-are copied from the GEOG 491 textbook (itself built from GEOG 370's and GEOG 215's), with a Navy
-look and app icons made from the new cover. The Welcome, Syllabus and Course resources pages are
+are copied from the GEOG 491 textbook (itself built from GEOG 370's and GEOG 215's), with a UNC-palette
+look (Clay top menu) and app icons made from the new cover. The Welcome, Syllabus and Course resources pages are
 filled in from the GEOG 567 syllabus (Spring 2026 revision); the class schedule and deadlines on
 Course resources are Spring 2026's and need updating for the next term. The five units each have a
 stub chapter.

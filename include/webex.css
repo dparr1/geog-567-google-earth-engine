@@ -1,9 +1,9 @@
 :root {
-  --incorrect: #983E82;
-  --incorrect_alpha: #edaddd;
-  --correct: #59935B;
-  --correct_alpha: #c0edc2;
-  --highlight: #467AAC;
+  --incorrect: #9F237E;
+  --incorrect_alpha: #EBCAE1;
+  --correct: #006D6A;
+  --correct_alpha: #B6DDC0;
+  --highlight: #2C5080;
 }
 
 .webex-check {}
