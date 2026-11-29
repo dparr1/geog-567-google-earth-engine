@@ -74,11 +74,13 @@ Nothing to do. Sign-in and question emails go out from `mail.geog215.org`, the s
   `main`, and the books' "Download PDF" links point there:
   https://github.com/dparr1/geog-567-google-earth-engine/releases/download/textbook-pdf/Google-Earth-Engine.pdf
 
-### 5. Optional: Google Analytics
+### 5. Google Tag Manager
 
-Create a GA4 property for geog567.org, then uncomment `google-analytics` in `_quarto-geog567.yml`
-with its measurement ID, and add the Google Analytics row back in `privacy.qmd`. Don't reuse
-GEOG 215's ID.
+geog567.org loads the Google Tag Manager container `GTM-K9P9ZMLC` on every page
+(`assets/google-tag.html` in the head and `assets/google-tag-body.html` just inside the body, both
+added by `_quarto-geog567.yml`). Set up GA4 or other tags inside that container in Tag Manager;
+nothing else in the repo needs to change. The daveparr.com copy and the PDF don't get it. The
+privacy policy lists Google Tag Manager and Google Analytics.
 
 ## Site layout
 
