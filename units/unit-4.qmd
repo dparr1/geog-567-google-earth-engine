@@ -1,0 +1,17 @@
+---
+title: "Unit 4: Change Detection"
+---
+
+This unit uses Earth Engine's decades of imagery to measure how places change. It covers comparing images from two dates, analyzing long time series, and telling real change from noise.
+
+## Chapter 4: [Change Detection](../chapters/change-detection.qmd)
+
+Where did the forest go, and when? This chapter compares images before and after an event, builds and charts time series, and introduces methods for detecting change and trends across decades of Landsat and Sentinel imagery.
+
+<!--
+  When the chapter quiz is written (see _templates/chapter-quiz.qmd), link it here:
+
+  ::: {.content-hidden when-profile="textbook"}
+  [Chapter 4 quiz](../chapters/change-detection-quiz.qmd)
+  :::
+-->

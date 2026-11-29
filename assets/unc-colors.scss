@@ -1,0 +1,163 @@
+/*-- scss:defaults --*/
+
+// UNC-Chapel Hill brand colors, from https://identity.unc.edu/brand/color/
+// Layered after sandstone (see the theme list in _quarto.yml), so these
+// replace Sandstone's own blues and grays.
+//
+// Every color here is on that page; nothing else is used. GEOG 567 has a
+// Clay top menu with black text and a Navy line under it, Navy headings and
+// buttons, Carolina Blue rules under section headings, and Franklin Fog for
+// the sidebar. That sets it apart from the GEOG 215 book (Bolin Creek), the
+// GEOG 370 book (Piedmont Pine) and the GEOG 491 book (Mountain Dusk).
+//
+// Contrast notes (WCAG 2.2 AA, which UNC follows for digital materials):
+// - Black on Clay is 5.9:1 (top menu). White on Clay is only 3.6:1, so the
+//   menu text is black.
+// - White on Navy is 14.5:1 (buttons).
+// - Navy text on white is 14.5:1, and 12.4:1 on Franklin Fog.
+// - Links use UNC's Hyperlink Blue (#007FAE, 4.5:1 on white), which UNC says
+//   to use on white only, so sidebar links use the body text color instead.
+// - Carolina Blue and Ginkgo are only used for lines and highlights, never text.
+
+$unc-carolina-blue: #4B9CD3;
+$unc-navy: #13294B;
+$unc-old-well-basin: #5B6670;
+$unc-cornerstone: #CFD3D5;
+$unc-franklin-fog: #ECEDED;
+$unc-hyperlink-blue: #007FAE;
+$unc-clay: #E95550;
+$unc-tulip-poplar: #FF9E1B;
+$unc-ginkgo: #FFD340;
+$unc-coastal-sand: #FFEEC2;
+$unc-piedmont-pine: #006D6A;
+$unc-dogwood: #B6DDC0;
+$unc-cloud: #EDF5FB;          // Cloud, for highlights
+$unc-fordham-fountain: #B7D7ED;
+$unc-bolin-creek: #2C5080;
+$unc-black: #000000;
+$unc-beautyberry: #9F237E;
+
+// Bootstrap theme colors.
+$primary: $unc-navy;
+$secondary: $unc-old-well-basin;
+$info: $unc-carolina-blue;
+$success: $unc-piedmont-pine;
+$warning: $unc-tulip-poplar;
+$danger: $unc-clay;
+$light: $unc-franklin-fog;
+$dark: $unc-navy;
+
+// Text. Body text stays near-black for readability; headings are Navy.
+$body-color: $unc-black;
+$headings-color: $unc-navy;
+$link-color: $unc-hyperlink-blue;
+$link-hover-color: $unc-navy;
+// Inline code (Bootstrap's default is pink); 7.4:1 on white.
+$code-color: $unc-beautyberry;
+
+// Top menu: Clay with black text (5.9:1). White on Clay is only 3.6:1, too
+// low for menu-sized text, so the current page and hover are marked with a
+// Navy underline instead of a lighter color.
+$navbar-bg: $unc-clay;
+$navbar-fg: $unc-black;
+$navbar-hl: $unc-black;
+
+// Left sidebar: Franklin Fog; the current page is Navy.
+$sidebar-bg: $unc-franklin-fog;
+$sidebar-fg: $unc-black;
+$sidebar-hl: $unc-navy;
+
+// Callout bars and icons.
+$callout-color-note: $unc-carolina-blue;
+$callout-color-tip: $unc-piedmont-pine;
+$callout-color-important: $unc-beautyberry;
+$callout-color-caution: $unc-tulip-poplar;
+$callout-color-warning: $unc-clay;
+
+/*-- scss:rules --*/
+
+// A Navy line under the Clay top menu, and a Navy underline on the current
+// page and on hover.
+.navbar {
+  border-bottom: 4px solid $unc-navy;
+}
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: $unc-navy;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.navbar .navbar-nav .nav-link.active {
+  font-weight: 700;
+}
+
+// Carolina Blue rule under section headings.
+#quarto-content h2,
+#quarto-content .h2 {
+  border-bottom-color: $unc-carolina-blue;
+}
+
+// Left Navy bar on block quotes.
+.blockquote,
+blockquote {
+  border-left-color: $unc-navy;
+}
+
+// Current sidebar page: bold, with a Navy marker.
+.sidebar-item .sidebar-link.active {
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 $unc-navy;
+  padding-left: 0.4rem;
+}
+
+// Title-block breadcrumbs sit on a light panel: keep them readable.
+.quarto-title-breadcrumbs .breadcrumb-item a {
+  color: $unc-navy;
+}
+
+::selection {
+  background: $unc-cloud;
+  color: $unc-navy;
+}
+
+// "Did you know..?" boxes for interesting facts. In a chapter:
+//
+//   ::: {.callout-note .did-you-know appearance="simple" icon=false}
+//   ## Did you know..?
+//
+//   The fact.
+//   :::
+//
+// A Ginkgo bar and a Coastal Sand panel, with a light bulb before the title.
+// (In the PDF it prints as an ordinary note box.)
+.callout.did-you-know {
+  border-left-color: $unc-ginkgo !important;
+  background-color: rgba($unc-coastal-sand, 0.6);
+}
+.callout.did-you-know .callout-title-container,
+.callout.did-you-know .callout-header,
+.callout.did-you-know > .callout-body > strong:first-child {
+  color: $unc-navy;
+  font-weight: 700;
+}
+.callout.did-you-know .callout-title-container::before {
+  content: "\1F4A1"; // light bulb
+  margin-right: 0.4em;
+}
+
+// Wide tables scroll sideways inside their own box on phones, instead of
+// making the whole page scroll (WCAG 1.4.10 Reflow).
+.quarto-float-tbl > div:has(> table) {
+  overflow-x: auto;
+}
+
+// Long bare URLs (Further reading) wrap, and self-check dropdowns with long
+// answers shrink, instead of widening the page.
+#quarto-document-content a {
+  overflow-wrap: anywhere;
+}
+.webex-select {
+  max-width: 100%;
+}

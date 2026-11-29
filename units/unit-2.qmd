@@ -1,0 +1,17 @@
+---
+title: "Unit 2: Image Processing"
+---
+
+This unit moves from loading imagery to working with it. It covers how satellites record the Earth in spectral bands, how to make composites and mask clouds, how to compute spectral indices such as NDVI, and how to summarize images over regions and through time with reducers.
+
+## Chapter 2: [Image Processing in Earth Engine](../chapters/image-processing.qmd)
+
+How do you turn thousands of cloudy satellite scenes into one clear picture of a place? This chapter covers band math and spectral indices, cloud masking, mosaics and composites, mapping a function over an image collection, and reducing images over regions and time.
+
+<!--
+  When the chapter quiz is written (see _templates/chapter-quiz.qmd), link it here:
+
+  ::: {.content-hidden when-profile="textbook"}
+  [Chapter 2 quiz](../chapters/image-processing-quiz.qmd)
+  :::
+-->

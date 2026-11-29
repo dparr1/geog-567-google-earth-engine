@@ -1,0 +1,74 @@
+# Course resources {.unnumbered}
+
+<!--
+  From the GEOG 567 syllabus Google Doc (Spring 2026 revision, 3/8/2026).
+  Update office hours, the schedule, and the deadlines for each new term.
+-->
+
+Assignments, slides, readings, and quizzes are on **Canvas**, and discussion is on **Microsoft Teams** (link on Canvas). This page collects the course staff, the class schedule, and assignment deadlines in one place. Dates are subject to change; changes are announced in class, on Canvas, and on Teams.
+
+## Course staff and office hours
+
+<!-- Staff emails and office hours appear only on geog567.org, behind the
+     sign-in. The public copy on daveparr.com leaves them out. -->
+::: {.content-visible when-profile="geog567"}
+| Who | Email | Office hours | Where |
+|:--|:--|:--|:--|
+| **Dr. David Parr**, instructor | <daveparr@unc.edu> | Mondays, 10 to 11am | 317B Carolina Hall |
+| | | Tuesdays, 6:30 to 7:30pm | [Zoom](https://unc.zoom.us/my/daveparr) |
+| | | Wednesdays, 11am to noon | 317B Carolina Hall |
+
+You can also message Dr. Parr on [Teams](https://teams.microsoft.com/l/chat/0/0?users=daveparr@ad.unc.edu).
+:::
+
+::: {.content-hidden when-profile="geog567"}
+Course staff, their emails, and office hours are listed on Canvas.
+:::
+
+Free peer tutoring is also available from the [UNC Learning Center](https://learningcenter.unc.edu/appointment-peer-tutoring/).
+
+## Class meetings
+
+Tuesdays and Thursdays, 9:30 to 10:45am, in Carolina Hall 322.
+
+## Units and the textbook
+
+| Unit | Assignment | In the textbook |
+|:--|:--|:--|
+| 1. Earth Engine Basics | Earth Engine basics | [Chapter 1: Getting Started with Earth Engine](chapters/earth-engine-basics.qmd) |
+| 2. Earth Engine Intermediate (image processing) | Image processing | [Chapter 2: Image Processing in Earth Engine](chapters/image-processing.qmd) |
+| 3. Supervised Classification | Supervised classification | [Chapter 3: Supervised Classification](chapters/supervised-classification.qmd) |
+| 4. Change Detection | Change detection | [Chapter 4: Change Detection](chapters/change-detection.qmd) |
+| 5. Earth Engine Applications | Vector data; Earth Engine applications | [Chapter 5: Earth Engine Applications](chapters/earth-engine-applications.qmd) |
+
+Each unit also has an online quiz on Canvas. The Springer textbook, *Cloud-Based Remote Sensing with Google Earth Engine* [@cardille2023], is free to download from [Springer](https://link.springer.com/book/10.1007/978-3-031-26588-4).
+
+## Class schedule (Spring 2026)
+
+| Date | |
+|:--|:--|
+| Thursday, January 8 | First day of class |
+| Wednesday, January 21 | Last day to drop |
+| Thursday, January 22 | JavaScript quiz, in class |
+| March 16 to 20 | Spring break (no class) |
+| Thursday, April 2 | Wellness Day (no class) |
+| Thursday, April 23 | Last day of class |
+| Thursday, May 7, 8 to 11am | Final exam: project presentations |
+
+### Research article presentations
+
+In class, subject to change: February 17, 19, 24, and 26; March 3, 5, 10, 12, 26, and 31; and April 9, 14, and 16.
+
+## Assignment and project deadlines (Spring 2026)
+
+All assignments and projects are submitted on Canvas. Deadlines are 11:59pm Eastern Time.
+
+| | Available on Canvas | Due | Free late period ends | Last day to resubmit |
+|:--|:--|:--|:--|:--|
+| Assignment 1 | 1/19 | 2/6 | 2/9 | 3/6 |
+| Assignment 2 | 2/9 | 2/20 | 2/22 | 3/20 |
+| Assignment 3 | 3/8 | 3/27 | 3/29 | 4/28 |
+| Assignment 4 | 3/8 | 3/27 | 3/29 | 4/28 |
+| Assignment 5 | 3/27 | 4/14 | 4/15 | 4/28 |
+| Assignment 6 | 3/27 | 4/14 | 4/15 | 4/28 |
+| Final project | 4/10 | 5/7 | 5/7 | 5/7 |
