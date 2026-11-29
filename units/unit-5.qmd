@@ -1,0 +1,17 @@
+---
+title: "Unit 5: Earth Engine Applications"
+---
+
+This unit puts the skills from the earlier units to work on real problems and shares the results. It looks at applications such as water, urban heat, and agriculture, works with vector data alongside imagery, and builds interactive Earth Engine apps.
+
+## Chapter 5: [Earth Engine Applications](../chapters/earth-engine-applications.qmd)
+
+How do you share what you found with people who don't write code? This chapter brings vector data and imagery together in applied analyses, exports results, and builds interactive Earth Engine apps with user interface widgets.
+
+<!--
+  When the chapter quiz is written (see _templates/chapter-quiz.qmd), link it here:
+
+  ::: {.content-hidden when-profile="textbook"}
+  [Chapter 5 quiz](../chapters/earth-engine-applications-quiz.qmd)
+  :::
+-->

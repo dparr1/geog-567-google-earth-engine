@@ -1,0 +1,63 @@
+<!--
+The PDF textbook (`--profile textbook`) has no Welcome page: it opens with
+the Preface instead. (The daveparr.com Action copies preface.qmd over this
+file before rendering, so the sidebar there says "Preface".)
+-->
+::: {.content-visible when-profile="textbook"}
+{{< include preface.qmd >}}
+:::
+
+::: {.content-hidden when-profile="textbook"}
+# Welcome {.unnumbered}
+
+**GEOG 567: Geospatial Data Analysis with Google Earth Engine**\
+University of North Carolina at Chapel Hill · Dr. David Parr
+
+![](images/cover-web.jpg){.welcome-cover fig-alt="Cover of the textbook Google Earth Engine, built for GEOG 567, by David Parr. A smiling green dragon in a starry wizard hat and tool belt waves a wand at a glowing globe, surrounded by a swirl of satellite image tiles, orbiting satellites, and computer screens showing maps and charts."}
+
+Hello and welcome to **Google Earth Engine**! I'm thrilled to have you here. Whether you're interested in tracking deforestation in the Amazon, monitoring urban heat islands in our own backyard, or mapping global water scarcity, you are in the right place.
+
+For a long time, the biggest hurdle in remote sensing and GIS wasn't our lack of curiosity; it was compute power. We used to spend days downloading a single Landsat tile, only to have our desktop software crash while trying to process it. Google Earth Engine (GEE) changes that entirely by bringing the analysis to the data.
+
+In this course, we move beyond being "button-pushers" in traditional GIS software. You will learn to:
+
+- **Write JavaScript code** to filter, visualize, and analyze massive data sets.
+- **Harness the power of the cloud** to perform time-series analysis over decades of Earth history.
+- **Apply machine learning** to classify land cover and detect change over time.
+- **Build interactive web apps** to share your spatial insights with the world.
+
+I'm here to support you every step of the way. Please reach out with any questions about the class, or just to chat about the fascinating world of data science. My office hours are open, and I encourage every student to stop by at least once during the semester.
+
+*Dr. Parr*
+
+## On this site
+
+| | |
+|:--|:--|
+| [**Syllabus**](syllabus.qmd) | How the course works: learning objectives, grading, and course policies. |
+| [**Textbook**](preface.qmd) | The course textbook, with self-check questions and a quiz for each chapter. Students sign in with the email on the class list. Also available as a [PDF](Google-Earth-Engine.pdf). |
+| [**Course resources**](materials.qmd) | Course staff and office hours, units and modules, the class schedule, and assignment deadlines. Students sign in with the email on the class list. |
+| [**About**](about.qmd) | About the instructor and author. |
+
+<!-- Home-screen app instructions: geog567.org only (assets/pwa-head.html). -->
+::: {.content-visible when-profile="geog567"}
+## Put this site on your phone
+
+You can add this site to your phone's home screen. It then opens full screen with its own GEOG 567 icon, like an app, and pages you've already read work without internet.
+
+- **iPhone or iPad (Safari):** tap **Share**, then **Add to Home Screen**.
+- **Android (Chrome):** tap the **⋮** menu, then **Add to Home screen** or **Install app**.
+
+Sign in inside the app by typing the 6-digit code from the sign-in email (the link in the email opens your web browser instead). Quizzes, polls, and questions still need an internet connection.
+:::
+
+## Course at a glance
+
+- **Meets:** Tuesdays and Thursdays, 9:30 to 10:45am, in Carolina Hall 322
+- **Prerequisite:** GEOG 370, or permission of the instructor
+- **Textbooks:** this book, and *Cloud-Based Remote Sensing with Google Earth Engine* [@cardille2023], free to download from [Springer](https://link.springer.com/book/10.1007/978-3-031-26588-4)
+- **Software:** the Google Earth Engine Code Editor, in Google Chrome
+- **Assignments and grades:** on Canvas
+- **Discussion:** Microsoft Teams (link on Canvas)
+
+:::

@@ -1,0 +1,17 @@
+---
+title: "Unit 1: Earth Engine Basics"
+---
+
+This unit gets you writing code in Google Earth Engine. It introduces the Code Editor, the JavaScript you need to work in it, and the building blocks of every Earth Engine script: images, image collections, features, and feature collections. By the end of the unit you can find a data set in the catalog, filter it by place and time, and put it on a map.
+
+## Chapter 1: [Getting Started with Earth Engine](../chapters/earth-engine-basics.qmd)
+
+What changes when the analysis goes to the data, instead of the data coming to your computer? This chapter tours the Earth Engine Code Editor and the data catalog, covers the JavaScript basics used throughout the book (variables, objects, lists, functions, and method chaining), and introduces Earth Engine's core objects and the difference between client-side and server-side code.
+
+<!--
+  When the chapter quiz is written (see _templates/chapter-quiz.qmd), link it here:
+
+  ::: {.content-hidden when-profile="textbook"}
+  [Chapter 1 quiz](../chapters/earth-engine-basics-quiz.qmd)
+  :::
+-->

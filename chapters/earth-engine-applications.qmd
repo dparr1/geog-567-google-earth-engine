@@ -1,0 +1,21 @@
+# Earth Engine Applications
+
+<!--
+  Stub. This chapter is still to be written from the Unit 5 lectures. The
+  layout follows _templates/chapter.qmd. When it is written, add its quiz
+  (chapters/earth-engine-applications-quiz.qmd and quizzes/earth-engine-applications.json; see quizzes/README.md).
+-->
+
+::: {.callout-note appearance="simple"}
+This chapter is being written and will appear here soon.
+:::
+
+## Learning objectives
+
+By the end of this chapter, you will be able to:
+
+- ...
+
+## Summary
+
+...

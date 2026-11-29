@@ -1,0 +1,17 @@
+---
+title: "Unit 3: Supervised Classification"
+---
+
+This unit uses machine learning to turn imagery into maps of land cover. It covers collecting training data, training and applying classifiers, and measuring how accurate the resulting map is.
+
+## Chapter 3: [Supervised Classification](../chapters/supervised-classification.qmd)
+
+How does a computer learn to tell a forest from a field? This chapter walks through a supervised land cover classification: choosing classes, collecting training points, training classifiers such as CART and random forests, applying them to an image, and assessing accuracy with a confusion matrix.
+
+<!--
+  When the chapter quiz is written (see _templates/chapter-quiz.qmd), link it here:
+
+  ::: {.content-hidden when-profile="textbook"}
+  [Chapter 3 quiz](../chapters/supervised-classification-quiz.qmd)
+  :::
+-->

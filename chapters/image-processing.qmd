@@ -1,0 +1,21 @@
+# Image Processing in Earth Engine
+
+<!--
+  Stub. This chapter is still to be written from the Unit 2 lectures. The
+  layout follows _templates/chapter.qmd. When it is written, add its quiz
+  (chapters/image-processing-quiz.qmd and quizzes/image-processing.json; see quizzes/README.md).
+-->
+
+::: {.callout-note appearance="simple"}
+This chapter is being written and will appear here soon.
+:::
+
+## Learning objectives
+
+By the end of this chapter, you will be able to:
+
+- ...
+
+## Summary
+
+...

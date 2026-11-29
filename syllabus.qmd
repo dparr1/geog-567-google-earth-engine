@@ -1,0 +1,282 @@
+# Syllabus {.unnumbered}
+
+**GEOG 567: Geospatial Data Analysis with Google Earth Engine**\
+University of North Carolina at Chapel Hill
+
+<!--
+  From the GEOG 567 syllabus Google Doc (Spring 2026 revision, 3/8/2026).
+  Update meeting times, dates, and the final exam for each new term.
+-->
+
+## Instructor
+
+**Dr. David Parr** (please call me Dr. Parr or Professor Parr)\
+**Office:** 317B Carolina Hall\
+**Email:** [daveparr\@unc.edu](mailto:daveparr@unc.edu){.email}\
+**Office hours:** see [Course resources](materials.qmd)
+
+Free peer tutoring is available from the [UNC Learning Center](https://learningcenter.unc.edu/appointment-peer-tutoring/).
+
+## Course essentials
+
+- **Meeting times and location:** Tuesdays and Thursdays, 9:30 to 10:45am, Carolina Hall 322
+- **Assignments, readings, and more:** Canvas
+- **Discussion board:** Microsoft Teams (link on Canvas)
+- **Prerequisite:** GEOG 370, or permission of the instructor
+- **IDEAs in Action Gen Ed:** FC-QUANT or FC-NATSCI; RESEARCH
+- **Instructional format:** In person
+- **Grading status:** Letter grade
+
+## Course description
+
+This course teaches students key concepts and skills for geospatial data analysis using the rich geospatial data resources, tools, and cloud computing facility on Google Earth Engine for environmental monitoring, mapping, modeling, and visualization. The course will enable students to pursue geospatial data analysis ranging from local to global scales to extract critical information for scientific understanding of the environment and for making science-based policies to address the environmental challenges we face today.
+
+## Units
+
+1.  **Earth Engine Basics**
+2.  **Earth Engine Intermediate** (image processing)
+3.  **Supervised Classification**
+4.  **Change Detection**
+5.  **Earth Engine Applications**
+
+Each unit has a chapter in the [textbook](preface.qmd). The class schedule and deadlines are on the [Course resources](materials.qmd) page.
+
+## Required text
+
+Alongside this book, our primary text is *Cloud-Based Remote Sensing with Google Earth Engine: Fundamentals and Applications*, published by Springer and edited by Cardille, Crowley, Saah, and Clinton [@cardille2023]. It is an open access textbook, free to download as a PDF or ePub from [Springer](https://link.springer.com/book/10.1007/978-3-031-26588-4). Additional readings are posted on Canvas.
+
+## Computers and software
+
+- **Canvas** is the primary site for assignments, quizzes, exams, and projects. You can also find the class checklist there, and links to Teams and office hours. Major announcements, including changes to the syllabus, are made on Canvas and Teams.
+- **Microsoft Teams** is for office hours meetings, group chats, questions about assignments, working with groups, and most announcements. Check our Teams class site often.
+- **Zoom** is for virtual office hours.
+- **UNC Check-In** (optional) is for check-ins during class.
+- **Gradescope** (optional) is for uploading in-class assignments and quizzes.
+- **Google Chrome** is the best browser for Earth Engine.
+- **Pen and pencil:** it's a good idea to bring them to class!
+
+You'll need a laptop or desktop computer (Mac, Linux, or PC), and optionally a mobile device.
+
+## Class expectations
+
+Slides are posted each week on Canvas (although they may not always be available before class). Readings are posted as PDFs or links. The expectation for readings is that you read them and can summarize their main points.
+
+Class sessions mix lecture, discussion, individual and group exercises, and "free" work time, in proportions that vary from week to week with the content.
+
+Students do best when they are actively engaged in developing mastery of the material, have a personal connection to what they are learning, and are socially connected to learning with their peers. Learn the concepts and practices of geospatial analysis, but more importantly, think about how to apply them to your own career path and life goals! Along the way, build relationships with your instructors and classmates.
+
+## Learning objectives
+
+Learning objectives are grouped by the final grade that students receive by showing mastery of them. Students who don't meet any of the learning objectives receive an F.
+
+All students who pass the course (with a minimum grade of **D**) will demonstrate the ability to:
+
+- Describe key concepts of geospatial analysis, remote sensing, and Google Earth Engine.
+
+Students who reach a higher level of mastery (a minimum grade of **C**) will also demonstrate the ability to:
+
+- Communicate their ideas with fluency and clarity.
+- Complete routine tasks with Google Earth Engine.
+
+Students who reach a higher level of mastery (a minimum grade of **B**) will also demonstrate the ability to:
+
+- Design, develop, and implement geographic information for a scientific spatial research project.
+- Discuss and present relevant research literature in remote sensing and Google Earth Engine.
+
+Students who reach the highest level of mastery (a grade of **A**) will also demonstrate the ability to:
+
+- Design, develop, and present a Google Earth Engine application for geospatial analysis.
+- Create an effective research paper demonstrating Google Earth Engine for geospatial analysis.
+
+### IDEAs in Action: Quantitative Reasoning (FC-QUANT)
+
+- Summarize, interpret, and present quantitative data in mathematical forms, such as graphs, diagrams, tables, or mathematical text.
+- Develop or compute representations of data using mathematical forms or equations as models, and use statistical methods to assess their validity.
+- Make and evaluate important assumptions in the estimation, modeling, and analysis of data, and recognize the limitations of the results.
+- Apply mathematical concepts, data, procedures, and solutions to make judgments and draw conclusions.
+- Synthesize and present quantitative data to others to explain findings or to provide quantitative evidence in support of a position.
+
+Questions you should be able to answer after the course: What is the role of mathematics in organizing and interpreting measurements of the world? How can mathematical models and quantitative analysis be used to summarize or synthesize data into knowledge and predictions? What methodology can we apply to validate or reject mathematical models, or to express our degree of confidence in them?
+
+### IDEAs in Action: Natural Scientific Investigation (FC-NATSCI)
+
+- Use scientific knowledge, logic, and imagination to construct and justify scientific claims about naturally occurring phenomena, including validation through rigorous empirical testing.
+- Analyze and apply processes of scientific inquiry as dictated by the phenomena and questions at hand: generating and testing hypotheses, designing investigations, collecting and interpreting data, making inferences that respect measurement error, building and defending arguments, revising conclusions based on new evidence or feedback, and synthesizing new knowledge into broader scientific understanding.
+- Evaluate science-related claims and information from popular and peer-reviewed sources by examining the relationship between evidence, arguments, and conclusions, and by assessing consistency with existing knowledge from valid and reliable scientific sources.
+- Identify, assess, and make informed decisions about ethical issues at the intersections of the natural sciences and society.
+
+Questions you should be able to answer after the course: What rules govern the natural world, and how are they discovered, tested, and validated? What is distinctive about the approach to understanding employed in the natural sciences? What challenges are encountered in making measurements of the natural world? What are the limits of investigation in the natural sciences?
+
+### IDEAs in Action: Research and Discovery (RESEARCH)
+
+- Frame a topic, develop an original research question or creative goal, and establish a point of view, creative approach, or hypothesis.
+- Obtain a procedural understanding of how conclusions can be reached in a field, and gather appropriate evidence.
+- Evaluate the quality of the arguments and evidence in support of the emerging product.
+- Communicate findings in clear and compelling ways.
+- Critique and identify the limits of the conclusions of the project, and generate ideas for future work.
+
+Questions you should be able to answer after the course: How do I establish my point of view, take intellectual risks, and begin producing original scholarship or creative works? How do I narrow my topic, critique current scholarship, and gather evidence in systematic and responsible ways? How do I evaluate my findings and communicate my conclusions?
+
+## Grading and evaluation: how this class works
+
+### Philosophy
+
+This course uses an unconventional approach to assessing learning called **specifications grading**. Instead of grading each assignment with points, everything is assessed with the ESRN rubric (below), based on whether you demonstrate the stated learning goals. Assignments are "bundled" into tiers that reflect a hierarchy of learning goals for the course, and final grades are based on which bundles you complete satisfactorily. Final grades aren't the goal of the course: they indicate which learning goals you have shown you accomplished.
+
+Since this approach is new to most students, I'll take however much time is needed to make sure you understand the expectations and are ready to succeed at the level you choose. My goal is to help every student reach Satisfactory or higher on every part of the course they take on, and to be transparent about expectations all semester.
+
+### Grade bundles
+
+There's a good deal of choice in how much you want to learn and how hard you want to work to show it. You might decide that passing with a D is enough for your goals, and that is a perfectly respectable choice if it lets you put your time into other things. If you aim for an A, know that you are taking on that work and challenge, and make sure you are in a personal and academic situation to reach that level of engagement.
+
+Final grades are awarded on these bundles. Every requirement in a bundle must be met to receive that grade.
+
+::: {.grade-bundles}
+| Grade | Graduate students | Requirements |
+|:--|:--|:----------|
+| **A** | High Pass | 5 Assignments (Satisfactory or Excellent); 1 Research Article Presentation (Satisfactory or Excellent); 5 Quizzes (Satisfactory); 1 Final Project and Project Presentation (Satisfactory or Excellent); a reflection essay on what you've learned |
+| **B** | Pass | 5 Assignments (Satisfactory or Excellent); 1 Research Article Presentation *or* 1 Final Project (Satisfactory or Excellent); 5 Quizzes (Satisfactory); a reflection essay on what you've learned |
+| **C** | Low Pass | 4 Assignments (Satisfactory or Excellent); 5 Quizzes (Satisfactory); a reflection essay on what you've learned |
+| **D** | | 1 Assignment (Satisfactory or Excellent); 5 Quizzes (Satisfactory); a reflection essay on what you've learned |
+| **F** | Not Passing | None of the requirements above are met. |
+:::
+
+### Assessment marks (ESRN)
+
+The only letter grade in the course is your final grade, and it reflects the bundles you have completed. It is not an assessment of your intelligence, your abilities, or your value as a person. It reflects what you demonstrated that you learned: no more, no less.
+
+Most work is assessed with this rubric. Satisfactory is not "minimally competent"; it means you met the assignment's learning goals and specifications (roughly a B, or 80 to 90% in traditional grading). Excellent is roughly an A. Revision Needed is not failure: it means the work doesn't meet the specifications *yet*.
+
+Canvas can't show ESRN marks, so they appear in the Canvas gradebook as numbers. These are not actual grades, and you should ignore any averages Canvas shows; use the class checklist instead.
+
+| Mark | In the Canvas gradebook |
+|:--|:--|
+| **E**xcellent | 3 |
+| **S**atisfactory | 2 |
+| **R**evision Needed | 1 |
+| **N**ot Assessable | 0 |
+
+**For an assignment or project to count toward your final grade, it must be marked 2 (Satisfactory) or 3 (Excellent).**
+
+### Excellent versus Satisfactory
+
+You don't need to be perfect to do good work; often, perfect is the enemy of the good. An Excellent mark means the work exceeds expectations. It might be technically perfect, with no nontrivial errors (the equivalent of 100%), or it might show significant learning beyond the specifications, such as advanced techniques not covered in class used correctly, background research that shows deep engagement with the subject, or novel and creative expression that greatly enhances the work. Not every assessment is eligible for an Excellent mark.
+
+### Specifications
+
+Each assignment comes with a set of specifications, the rules your work needs to meet. Think of it like an engineering project building a bridge: no engineer gets paid for half a bridge. The work either demonstrates satisfactory mastery or it doesn't yet. You choose which assignments to complete and what grade to aim for, and you don't need to be perfect on every assignment, just Satisfactory on most of your work.
+
+## Course assessment components
+
+| Component | Total |
+|:--|:--|
+| Quizzes | 5 |
+| Assignments | 5 |
+| Final Project and Presentation | 1 |
+| Research Article Presentation | 1 |
+| Reflection essay | 1 |
+
+### Assignments
+
+Five skill-building Earth Engine lab assignments, on Earth Engine basics, image processing, supervised classification, change detection, vector data, and Earth Engine applications.
+
+### Final project and presentation
+
+An individual Earth Engine application and report, presented during the final exam period.
+
+### Quizzes
+
+Five online quizzes, one for each unit, on the readings and lectures. They are untimed, and you may retake a quiz once a day. To pass a quiz, you need 100% correct.
+
+### Research article presentation
+
+Working in groups, students present in detail on a research article that uses Earth Engine, including an active part for the class. Taking part in other students' presentations is part of your grade too.
+
+### Feedback
+
+In many college classes, grades and feedback get confused. Meaningful, timely feedback designed to improve your work is far more useful than a grade, and this grading system separates the two. I aim to turn feedback around quickly, focusing on the key ideas and specifics that will most improve your work and that relate to the assignment's learning objectives, rather than every detail. Use the feedback to revise your work or improve future work, and email me or come to office hours with specific questions.
+
+### Revising work
+
+Learning is a process, and you can't always expect to be perfect the first time. If something isn't Satisfactory yet, you can revise and resubmit it by the resubmission deadline (see [Course resources](materials.qmd)).
+
+## Top Student Award
+
+Grades are one measure, often imperfect, of your work in a class. Learning is about developing knowledge, skills, relationships, and capabilities that will serve you well in the future. These principles have been useful to me in thinking about how to learn:
+
+- **Learning is more important than grades.** Grades are, at best, an indicator of your work in a course. Learning is a lifelong process of growth and understanding.
+- **Process is more important than product.** There is no perfection. A true student works to improve the process of the work, not just the outcome.
+- **Curiosity is more important than content.** Facts, and the truths they embody, are important. Slightly more important is a willingness to be curious: to ask meaningful, deep, powerful questions. *Why* is the most important word.
+- **Collaboration is more important than individual effort.** The more you work to make others stronger, the stronger you become. Reach out to your instructors and your peers!
+
+One student will be recognized as the class's **Top Student** for best embodying these principles of learning, process, curiosity, and collaboration. Grades are not the measure: it could be any student.
+
+## Frequently asked questions
+
+**I'm not really a computer person...** That's not really a question, but I hear it a lot. Chances are you aren't giving yourself enough credit: 99.9% of students can do the work in this class if they stick with it. Ask questions, get help when you need it, and keep trying.
+
+**Is it okay to visit office hours?** Yes! For any reason. Stop by to ask about class, jobs, or life, or just to nerd out.
+
+**What if I almost meet the requirements for the next bundle, like everything for a B but one assignment?** Then you've earned a C, and there's nothing wrong with that. In some cases I may consider a +/- grade (such as a C+), but don't count on it. The specifications are there for a reason.
+
+**Can I really pick my grade and the work I want to do?** Yes! As long as your work is Satisfactory or Excellent by the assignment's specifications, you're in good shape. If you're motivated for an A, you'll learn and do more. There's no reason anyone should fail this class.
+
+## Course policies
+
+### Behavior
+
+Respect your peers, your instructors (including substitutes and guests), and yourself. Interact respectfully with your classmates and instructors, and when working in groups, respect the time and thoughts of every person in the group.
+
+Respect your own thoughts and skills, too. In programming it is easy to get confused and frustrated, but confusion is often a sign of deep thought as you make sense of the material. Negative and insulting language about your own abilities will not be tolerated. Any time you feel disrespected, or think you might have to act in a way that could seem disrespectful, talk to me about it.
+
+### Communication
+
+With college instructors, teaching assistants, and peers, it's best to start with formal, direct communication, then adjust once you know how the other person likes to communicate. Personally, I like casual and direct communication. Put the most important point first. Be kind and be brief! Please address your instructor as **Dr. Parr** or **Professor Parr**.
+
+### Late work
+
+Assignments are due at 11:59pm Eastern Time in the matching Canvas assignment. Work turned in late for any reason (a poor internet connection, the wrong submission site, Canvas problems, and so on) is late. Each assignment has a short free late period, listed with the deadlines on the [Course resources](materials.qmd) page; after that, late work does not count toward your final grade.
+
+### Extenuating circumstances
+
+Life can be difficult at times, and most college students go through a hard semester. I'm on your side, and I want you to succeed. If something is keeping you from doing your best work, schedule an office hours visit and talk to me.
+
+### Artificial intelligence (AI)
+
+Work you submit for assessment, including assignments, projects, and exams, must be your own original work. Copying an assignment in whole or in part is plagiarism. Using resources, including AI tools such as ChatGPT or Claude, is encouraged for exploring your learning, and in class we'll learn how to use AI to troubleshoot coding problems. You should not, however, submit any work for assessment that was generated in whole or in part by AI.
+
+### Code of conduct
+
+All students are expected to follow University policy and the UNC Student Code of Conduct, including its policies on academic integrity. Read more at [studentconduct.unc.edu](https://studentconduct.unc.edu/). What counts as cheating can change from one activity to another: collaboration may be encouraged on an assignment but be cheating on an exam. Follow the guidelines for each activity, and ask if you're unsure. Don't be a cheater!
+
+### University class attendance policy
+
+As stated in the University's [Class Attendance Policy](https://catalog.unc.edu/policies-procedures/attendance-grading-examination/#text), no right or privilege exists that permits a student to be absent from any class meetings, except for these University Approved Absences:
+
+1.  Authorized University activities. The [University Approved Absence Office (UAAO)](https://uaao.unc.edu/) has information and [FAQs for students](https://uaao.unc.edu/faqs-for-students/).
+2.  Disability, religious observance, pregnancy, or short-term military service, as required by law and approved by the [University Compliance Office](https://eoc.unc.edu/what-we-do/accommodations/), or for short-term military service, the Dean of Students.
+3.  A significant health condition and/or personal or family emergency, as approved by the [Office of the Dean of Students](https://odos.unc.edu/), [Gender Violence Service Coordinators](https://gvsc.unc.edu/), and/or the [University Compliance Office](https://eoc.unc.edu/what-we-do/accommodations/).
+
+### Acceptable use
+
+By attending UNC-Chapel Hill, you agree to follow University policies on the acceptable use of IT systems and services. The Acceptable Use Policy sets the expectation that you use the University's technology responsibly, consistent with its mission, including protecting the privacy of class participants and respecting others' intellectual property. See the full [Information Technology Acceptable Use Policy](https://policies.unc.edu/TDClient/2833/Portal/KB/ArticleDet?ID=131247) and [Safe Computing at UNC](https://safecomputing.unc.edu/).
+
+### Data security and privacy
+
+UNC-Chapel Hill is committed to transparency as a state institution, to protecting certain types of information, and to using the information it collects only for appropriate purposes. See the [UNC-Chapel Hill Privacy Statement](https://www.unc.edu/about/privacy-statement/). The tools in Canvas, such as the discussion forum, assignments, mailbox, gradebook, and quizzes, share FERPA-protected information privately between instructors and individual students.
+
+### Grade appeals
+
+If you have concerns about grading, or think you have received an incorrect grade, talk with me as soon as possible. If we can't resolve the issue, you may talk to the Geography department's director of undergraduate studies or department chair.
+
+### Syllabus changes
+
+The instructor reserves the right to make changes to the syllabus, including project due dates and test dates. Changes will be announced as early as possible.
+
+### Required statement
+
+This course engages diverse scholarly perspectives to develop critical thinking, analysis, and debate, and inclusion of a reading does not imply endorsement.
+
+## Services and student support
+
+For student services like accommodations, the writing center, and other resources on campus for you to get help, see the [Student Services](student-services.qmd) page.
