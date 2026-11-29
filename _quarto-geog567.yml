@@ -4,7 +4,7 @@
 format:
   html:
     include-in-header:
-      # Google Tag Manager (GTM-K9P9ZMLC), geog567.org only.
+      # Google Tag Manager (GTM-K9P9ZMLC) and GA4 (G-GREV8EM7D7), geog567.org only.
       - assets/google-tag.html
       - assets/auth-gate.html
       # Home-screen app: manifest, icons, iPhone tags, offline service worker.
@@ -21,9 +21,8 @@ format:
       - assets/notifications.html
 
 book:
-  # Analytics for geog567.org go through Google Tag Manager
-  # (assets/google-tag.html, GTM-K9P9ZMLC), so Quarto's own google-analytics
-  # option stays off. Don't add GEOG 215's G-E3QTGKCHDQ here.
+  # Analytics for geog567.org (GTM-K9P9ZMLC and GA4 G-GREV8EM7D7) are in
+  # assets/google-tag.html, so Quarto's own google-analytics option stays off. Don't add GEOG 215's G-E3QTGKCHDQ here.
 
   # Privacy policy link on every page (the sign-in screen links to it too).
   page-footer:
